@@ -1,0 +1,6 @@
+{
+  "name": "CareSense AI",
+  "description": "Intelligent Patient Monitoring, Early Warning & Hospital Operations Platform with ESP32 Wearable Hardware Integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
