@@ -55,7 +55,7 @@ async function startServer() {
   }
 
   server.listen(PORT, '0.0.0.0', () => {
-    console.log(`CareSense AI server running on http://0.0.0.0:${PORT}`);
+    console.log("CareSense AI server running on http://localhost:3000");
   });
 }
 
